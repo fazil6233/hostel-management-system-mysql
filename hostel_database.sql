@@ -1,5 +1,3 @@
-
-
 DROP DATABASE IF EXISTS hostel_db;
 CREATE DATABASE hostel_db;
 USE hostel_db;
