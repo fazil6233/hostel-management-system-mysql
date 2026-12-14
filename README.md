@@ -33,3 +33,12 @@ A relational database project that manages hostel operations: students, rooms, r
 - One student has many fees (1:N)
 - One student can raise many complaints, and a complaint can refer to a room (1:N)
 
+## Tools & Technologies Used
+
+|**Category**|	  **Tool**|
+|---|---|
+|Database	|        MySQL|
+|Language |         SQL (DDL & DML)|
+|Client/IDE	  |    MySQL Workbench / MySQL CLI|
+|Version Control |	Git & GitHub|
+
