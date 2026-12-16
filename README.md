@@ -4,7 +4,7 @@ A relational database project that manages hostel operations: students, rooms, r
 
 ## Hostel Management ER Diagram
 <p align="center">
-  <img src="images/hostel_management_er_diagram.png" width="900" alt="Hostel Management ER Diagram">
+  <img src="images/er_diagram.png" width="900" alt="Hostel Management ER Diagram">
 </p>
 
 ## Features
