@@ -2,10 +2,7 @@
 
 A relational database project that manages hostel operations: students, rooms, room allocation, fee payments and complaints. It replaces paper registers with a structured MySQL database
 
-## Hostel Management ER Diagram
-<p align="center">
-  <img src="images/er_diagram.png" width="900" alt="Hostel Management ER Diagram">
-</p>
+
 
 ## Features
 - Store student details along with guardian information
@@ -41,6 +38,11 @@ A relational database project that manages hostel operations: students, rooms, r
 |Language |         SQL (DDL & DML)|
 |Client/IDE	  |    MySQL Workbench / MySQL CLI|
 |Version Control |	Git & GitHub|
+
+## Hostel Management ER Diagram
+<p align="center">
+  <img src="images/er_diagram.png" width="900" alt="Hostel Management ER Diagram">
+</p>
 
 
 ## Database Design
