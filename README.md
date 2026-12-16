@@ -1,3 +1,5 @@
+<img src="images/hostel_management.png"  width="1000"/>;
+
 # Hostel Management System (MySQL)
 
 A relational database project that manages hostel operations: students, rooms, room allocation, fee payments and complaints. It replaces paper registers with a structured MySQL database
