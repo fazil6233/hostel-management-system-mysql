@@ -1,4 +1,4 @@
-<img src="images/hostel_management.png"  width="1000"/>;
+<img src="images/hostel_management.png"  width="1000"/>
 
 # Hostel Management System (MySQL)
 
