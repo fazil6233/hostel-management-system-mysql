@@ -392,4 +392,42 @@ SELECT room_id, hostel_id, room_number, rent FROM rooms WHERE rent = (SELECT MAX
 
 ---
 
+## Advantages
+
+- **Centralised data**: Hostels, students, rooms, allocations, fees and complaints are stored in one database instead of separate registers.
+- **Less redundancy**: Tables are linked by foreign keys, so each piece of data is stored only once.
+- **Data integrity**: PRIMARY KEY, UNIQUE, NOT NULL, CHECK and ENUM constraints block invalid data.
+- **Room history**: The allocations table records check-in and check-out dates and an Active/Vacated status.
+- **Fee and complaint tracking**: Payments (Pending/Partial/Paid) and complaints (Open/In Progress/Resolved) can be tracked and reported.
+- **Fast reporting**: SQL joins, sub queries and window functions give quick reports such as vacant rooms and hostel-wise collections.
+
+---
+
+## Limitations
+
+- **No user interface**: The system works only through SQL, with no front end or login screen.
+- **No security or user roles**: There is no authentication, and sensitive data is stored as plain text.
+- **Capacity not enforced**: More students than a room's capacity can be allocated to it.
+- **Overlapping allocations**: A student can have two Active rooms at the same time.
+- **Manual fee handling**: Fee status and amounts must be updated by hand, with no automatic fee generation or late fines.
+- **Limited scope and no audit trail**: Visitors, attendance and mess menus are not covered, and changes to records are not logged.
+
+---
+
+## Future Scope
+
+- **Web or mobile app**: Build a front end with separate logins for admin, warden and student.
+- **Triggers and stored procedures**: Block over-capacity allocations and update fee status automatically.
+- **Automated fee management**: Generate monthly fees, send due reminders and issue receipts.
+- **Online payments**: Integrate UPI or card payments and store each payment as a separate transaction.
+- **More modules**: Add visitor logs, attendance, leave requests, mess management and maintenance records.
+- **Dashboards and security**: Show occupancy and collection charts, and add encryption, role-based access and backups.
+
+---
+## Conclusion
+
+The Hostel Management System replaces manual registers with a structured MySQL database that keeps hostel, student, room, fee and complaint data consistent and easy to report on. It still needs a user interface, automatic rules and online payments, and adding these would make it a complete application for daily hostel administration.
+
+
+
 
